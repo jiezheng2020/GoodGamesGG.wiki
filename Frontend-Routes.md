@@ -1,43 +1,76 @@
-# User-facing routes
+# Frontend Routes
 
-## `/login`
+## /home-page
 
-### Log in page
+### Home Page
 
-This page displays a log in form
+This page displays the default home screen to not logged in users
 
-* `GET /login`
-* `POST /login`
+* `GET /home-page`
+* `POST /home-page`
 
-## `/signup`
 
-This page displays a signup form.
 
-### Sign up page
+## /home-page/user
 
-* `GET /signup`
-* `POST /signup`
+### Home Page (logged in)
 
-## `/`
+This page will render the default home screen along with game specific information relevant to the user
 
-This page displays the ten most recent FauxTweets and their FauxLikes, as well as a navigation bar with login/signup or logout buttons.  Each FauxTweet has an update and delete button _if it belongs to the currently logged in user_.  Logged in users can FauxLike the FauxTweets on this page.
+* `GET /home-page/:id`
+* `POST /home-page/:id`
 
-* `GET /`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
 
-## `/fauxtweets`
+## /sign-up
 
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+### Sign Up page
 
-* `POST /fauxtweets`
+This page will render a form for a user to create an account
 
-## `/fauxtweets/:id`
+* `GET /sign-up`
+* `POST /sign-up`
 
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
 
-* `GET /fauxtweets/:id`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
-* `POST /fauxtweets/:id/fauxcomments`
-* `DELETE /fauxtweets/:id/fauxcomments`
+
+## /myGames
+
+### My Games Page
+
+This page will render all of the games the user has added to their library (played, wants to play, currently playing)
+
+* `GET /myGames`
+* `POST /myGames`
+* `PUT /myGames`
+* `DELETE /myGames`
+
+
+
+## /accountInfo
+
+### Accounts page
+
+This page will render personal info specific to the user, name, username, email, etc.
+
+* `GET /accountInfo`
+* `POST /accountInfo`
+* `PUT /accountInfo`
+* `DELETE /accountInfo`
+
+
+## /game/:id
+
+### Game Page
+
+This page will render info specific to a certain game and allow users to leave a review or rating as well as add that game to their library
+
+* `GET /game/:id`
+
+
+
+## /notFound
+
+### Errors Page
+
+This page will render a not found error when a user tries to access information not available to our site
+
+* `POST /notFound`
