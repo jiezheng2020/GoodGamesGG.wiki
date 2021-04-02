@@ -20,7 +20,7 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 
 ## 4. Ratings
 
-* Logged in users can rate a game from ______.
+* Logged in users can rate a game from 1 to 5 stars rating.
 * Logged in users can edit and delete their own ratings.
 * All users can view ratings on games.
 
