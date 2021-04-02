@@ -28,17 +28,18 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 
 * Logged in users can set a game's played status to haven't played, played, or want to play.
 * Logged in users can remove the played status from the game.
+* Logged out users______.
 
 ## 6. Game Collections
 
-* Logged in users can add fauxtags to their fauxtweets.
-* All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
+* Logged in users can add games to their collection ________.
+* Logged out users will not be able to access the collection feature.
 
 ## 7. Production README
 
-* Brief explanation of what the app is and does.
+* GoodGamesGG will be a website tailored to gamers who want to find recommendations for games similar to their preferences, whether its' by console type or genres.
 * How to start development environment
-* Technologies used
+* Technologies used // 
 * Link to live site
 * Link to Wiki docs
 * Discussion of two features that show off the team's technical abilities
