@@ -48,7 +48,6 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 
 ## 8. Bonus Features
 
-* Display a list of recent commonly used fauxtags.
-* Users can search for other users to view all of their fauxtweets.
+* Display a list of games sorted by genre
 
 [GoodGamesGG]:https://www.google.com/
