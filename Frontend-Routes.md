@@ -4,7 +4,7 @@
 
 ### Home Page
 
-This page displays the default home screen to not logged in users
+This page displays the default home screen to not logged in users with nav bar to different links such as games and a sign up page.
 
 * `GET /home-page`
 * `POST /home-page`
@@ -15,7 +15,7 @@ This page displays the default home screen to not logged in users
 
 ### Home Page (logged in)
 
-This page will render the default home screen along with game specific information relevant to the user
+This page will render the default home screen along with game specific information relevant to the user 
 
 * `GET /home-page/:id`
 * `POST /home-page/:id`
