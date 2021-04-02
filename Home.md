@@ -27,7 +27,7 @@ Routes that return an HTML page that the user can interact with
 
 [Goodreads]: https://https://www.goodreads.com//
 
-[Feature List]: ./MVP-Features-List
+[MVP Features List]: ./MVP-Features-List
 
 [User Stories and Acceptance Criteria]: ./user-stories
 
