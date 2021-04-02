@@ -1,12 +1,10 @@
-# Welcome to the express-project-planning-example wiki!
+# Welcome to the GoodGames!
 
-This example will be based off of [Twitter].
+GoodGames, a [Goodreads] clone, is a social cataloging website that allows users to
+search its database of videogames. Users can signup/login to create lists of videogames
+to help keep track of and organize their videogame history.
 
-Bluebird, a [Twitter] clone, is a social media application that allows users to
-publicly share short snippets of text that can be viewed and liked by other
-users.
-
-## [Feature List]
+## [MVP Features List]
 
 List of features needed for the minimum viable product, MVP
 
@@ -27,7 +25,7 @@ accessing the database from the backend
 
 Routes that return an HTML page that the user can interact with
 
-[Twitter]: https://twitter.com/
+[Goodreads]: https://https://www.goodreads.com//
 
 [Feature List]: ./MVP-Features-List
 
