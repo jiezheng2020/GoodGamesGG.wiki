@@ -44,30 +44,30 @@
 
 * As a logged in and authorized user, I want to be able to easily search games via the navigation bar to find more information about a specific game.
   * When I've searched the game:
-    * I can see a list of all the games that have the string I've searched anywhere in the name
-       * So I can choose from a multitude of games
+     * I can see a list of all the games that have the string I've searched anywhere in the name
+        * So I can choose from a multitude of games
 
 
 ### Adding a Review/Rating
 
 * As a logged in and authorized user, I want to add a review or rating to a game.
   *  When I'm on the game page:
-    * I would like a clear area with a ratings bar, a text box, and a submit button for me to be able to add a rating/review
-    * I would like to see the review in the review on the page as soon as I submit the review
+     * I would like a clear area with a ratings bar, a text box, and a submit button for me to be able to add a rating/review
+     * I would like to see the review in the review on the page as soon as I submit the review
 
 ### Editing a Review/Rating
 
 * As a logged in and authorized user, I want to edit a review or rating to a game by clicking the edit button.
   *  When I'm on the game page:
-    * I would like an edit button on my review/rating so I can easily, click and edit the rating/review.
-      * In case I change my mind later
+     * I would like an edit button on my review/rating so I can easily, click and edit the rating/review.
+       * In case I change my mind later
 
 
 ### Deleting a Review/Rating
 
 * As a logged in and authorized user, I want be able to delete a rating or review of a game by clicking the delete button.
   *  When I'm on the games:
-    * I would like a delete button on my review/rating so I can quickly delete the rating/review.
+     * I would like a delete button on my review/rating so I can quickly delete the rating/review.
 
 
 ## My Games
@@ -76,16 +76,16 @@
 
 * As a logged in and authorized user, I want to be able to see all the games in my games list.
   *  When I'm on my games list page:
-    * I would like a list of all games I have added to my games list
-    * I would like to filter games between the play status
-    * I would like to be able to change the play status of the game through a selection list
+     * I would like a list of all games I have added to my games list
+     * I would like to filter games between the play status
+     * I would like to be able to change the play status of the game through a selection list
 
 ### Adding to My Games
 
 * As a logged in and authorized user, I want to add a game to my games so I can keep track of what games I've played, am playing, or want to play.
   *  When I'm on the game page:
-    * I would a selection list on the page to be able to quickly add the game to my games list under the specified play status
-    * I would like to be able to change the status through the same selection list if I had made an initial mistake
+     * I would a selection list on the page to be able to quickly add the game to my games list under the specified play status
+     * I would like to be able to change the status through the same selection list if I had made an initial mistake
 
 
 
