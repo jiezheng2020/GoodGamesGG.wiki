@@ -73,4 +73,4 @@ This page will render info specific to a certain game and allow users to leave a
 
 This page will render a not found error when a user tries to access information not available to our site
 
-* `POST /notFound`
+* `GET /notFound`
