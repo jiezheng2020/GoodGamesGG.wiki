@@ -40,7 +40,7 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 * GoodGamesGG will be a website tailored to gamers who want to find recommendations for games similar to their preferences, whether it's by console type or genres.
 * How to start development environment
 * Technologies used // Postresql, HTML/CSS, Node, Express technologies will be utilized to create and seed our database and connect it the front end of our application.  
-[GoodGamesGG]
+* [GoodGamesGG]
 * Link to Wiki docs
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
