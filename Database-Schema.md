@@ -2,53 +2,62 @@
 
 ## `users`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| username    | string    | not null,                 |
-| email       | string    | not null, indexed, unique |
-| created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
+| column name    | data type | details               |   |   |
+|----------------|-----------|-----------------------|---|---|
+| id             | integer   | not null, primary key |   |   |
+| name           | string    | not null              |   |   |
+| email          | string    | not null, unique      |   |   |
+| hashedPassword | string    | not null              |   |   |
+| ps4            | boolean   |                       |   |   |
+| xbox           | boolean   |                       |   |   |
+| pc             | boolean   |                       |   |   |
 
-* index on `email, unique: true`
+## `games`
 
-## `fauxtweets`
+| column name   | data type | details               |   |   |
+|---------------|-----------|-----------------------|---|---|
+| id            | integer   | not null, primary key |   |   |
+| title         | string    | not null              |   |   |
+| publisher     | string    |                       |   |   |
+| developer     | string    |                       |   |   |
+| release date  | date      |                       |   |   |
+| description   | text      |                       |   |   |
+| overallRating | decimal   |                       |   |   |
+| imageHref     | string    |                       |   |   |
+| ps4           | boolean   |                       |   |   |
+| xbox          | boolean   |                       |   |   |
+| pc            | boolean   |                       |   |   |
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| content     | string    | not null              |
-| userId      | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+## `library`
 
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| id          | integer   | not null, primary key |   |   |
+| name        | string    | not null              |   |   |
+| played      | integer   | not null              |   |   |
+| userId      | int       | not null, foreign key |   |   |
+| gameId      | int       | not null, foreign key |   |   |
 * `userId` references `users` table
+* `gameId` references `games` table
 
-## `fauxcomments`
+## `reviews`
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| content       | string    | not null              |
-| userId        | integer   | not null, foreign key |
-| fauxCommentId | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
-
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| id          | integer   | not null, primary key |   |   |
+| body        | text      | not null              |   |   |
+| userId      | integer   | not null, foreign key |   |   |
+| gameId      | integer   | not null, foreign key |   |   |
 * `userId` references `users` table
-* `fauxCommentId` references `fauxcomments` table
+* `gameId` references `games` table
 
-## `fauxlikes`
+## `ratings`
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
-| fauxTweetId   | integer   | indexed, foreign key           |
-| fauxCommentId | integer   | indexed, foreign key           |
-
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| id          | integer   | not null, primary key |   |   |
+| body        | text      | not null              |   |   |
+| userId      | integer   | not null, foreign key |   |   |
+| gameId      | integer   | not null, foreign key |   |   |
 * `userId` references `users` table
-* `fauxTweetId` references `fauxtweets` table
-* `fauxCommentId` references `fauxcomments` table
-* Unique index on `[userId, fauxTweetId]`
-* Unique index on `[userId, fauxCommentId]`
+* `gameId` references `games` table
