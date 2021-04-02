@@ -35,40 +35,57 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the home page with the login and signup forms.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## Games
 
-### Create FauxTweets
+### Search Games
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in and authorized user, I want to be able to easily search games via the navigation bar to find more information about a specific game.
+  * When I've searched the game:
+    * I can see a list of all the games that have the string I've searched anywhere in the name
+       * So I can choose from a multitude of games
 
-### Viewing FauxTweets
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+### Adding a Review/Rating
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in and authorized user, I want to add a review or rating to a game.
+  *  When I'm on the game page:
+    * I would like a clear area with a ratings bar, a text box, and a submit button for me to be able to add a rating/review
+    * I would like to see the review in the review on the page as soon as I submit the review
 
-### Updating FauxTweets
+### Editing a Review/Rating
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in and authorized user, I want to edit a review or rating to a game by clicking the edit button.
+  *  When I'm on the game page:
+    * I would like an edit button on my review/rating so I can easily, click and edit the rating/review.
+      * In case I change my mind later
 
-### Deleting FauxTweets
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+### Deleting a Review/Rating
+
+* As a logged in and authorized user, I want be able to delete a rating or review of a game by clicking the delete button.
+  *  When I'm on the games:
+    * I would like a delete button on my review/rating so I can quickly delete the rating/review.
+
+
+## My Games
+
+### Viewing My Games
+
+* As a logged in and authorized user, I want to be able to see all the games in my games list.
+  *  When I'm on my games list page:
+    * I would like a list of all games I have added to my games list
+    * I would like to filter games between the play status
+    * I would like to be able to change the play status of the game through a selection list
+
+### Adding to My Games
+
+* As a logged in and authorized user, I want to add a game to my games so I can keep track of what games I've played, am playing, or want to play.
+  *  When I'm on the game page:
+    * I would a selection list on the page to be able to quickly add the game to my games list under the specified play status
+    * I would like to be able to change the status through the same selection list if I had made an initial mistake
+
+
+
