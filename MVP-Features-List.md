@@ -7,7 +7,7 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like reviewing/rating games and adding them to their collection).
-* Logged in users are directed to the home which displays their recommended games by preference.
+* Logged in users are directed to the home page which displays their recommended games by console type.
 * Logged out users are directed to the home page displaying several of the highest rated games.
 
 ## 2. Hosting on Heroku
