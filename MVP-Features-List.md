@@ -1,6 +1,6 @@
 # MVP List
 
-FauxTwitterClone, a Twitter clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda.
+GoodGamesGG, a Goodreads clone, is a website for users to search for games, share reviews, and keep track of the games they are interested in. 
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
