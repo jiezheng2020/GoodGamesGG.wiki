@@ -28,7 +28,7 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 
 * Logged in users can set a game's played status to haven't played, played, or want to play.
 * Logged in users can remove the played status from the game.
-* Logged out users______.
+* Logged out user will not be able to access this feature without logging in.
 
 ## 6. Game Collections
 
