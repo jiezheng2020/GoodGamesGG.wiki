@@ -2,16 +2,13 @@
 
 ## `users`
 
-| column name    | data type | details                |   |   |
-|----------------|-----------|------------------------|---|---|
-| id             | integer   | not null, primary key  |   |   |
-| name           | string    | not null               |   |   |
-| userName       | string    | not null               |   |   |
-| email          | string    | not null, unique       |   |   |
-| hashedPassword | string    | not null               |   |   |
-| ps4            | boolean   | not null, default true |   |   |
-| xbox           | boolean   | not null, default true |   |   |
-| pc             | boolean   | not null, default true |   |   |
+| column name    | data type | details               |   |   |
+|----------------|-----------|-----------------------|---|---|
+| id             | integer   | not null, primary key |   |   |
+| name           | string    | not null              |   |   |
+| userName       | string    | not null, unique      |   |   |
+| email          | string    | not null              |   |   |
+| hashedPassword | string    | not null              |   |   |
 
 ## `games`
 
@@ -23,12 +20,35 @@
 | developer     | string    | not null                          |   |   |
 | releaseDate   | date      | not null                          |   |   |
 | description   | text      | not null                          |   |   |
-| Genre         | string    | not null                          |   |   |
-| overallRating | decimal   |                                   |   |   |
+| overallRating | decimal   | not null                          |   |   |
 | imageHref     | string    | not null, default image not found |   |   |
-| ps4           | boolean   | not null, default false           |   |   |
-| xbox          | boolean   | not null, default false           |   |   |
-| pc            | boolean   | not null, default false           |   |   |
+
+## `consoles`
+
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| id          | integer   | not null, primary key |   |   |
+| name        | string    | not null              |   |   |
+
+## `user_consoles`
+
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| id          | integer   | not null, primary key |   |   |
+| userId      | integer   | not null              |   |   |
+| consoleId   | integer   | not null              |   |   |
+* `userId` references `users` table
+* `consoleId` references `consoles` table
+
+## `game_consoles`
+
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| id          | integer   | not null, primary key |   |   |
+| gameId      | integer   | not null              |   |   |
+| consoleId   | integer   | not null              |   |   |
+* `gameId` references `games` table
+* `consoleId references `console` table
 
 ## `libraries`
 
@@ -37,11 +57,19 @@
 | id          | integer   | not null, primary key |   |   |
 | name        | string    | not null              |   |   |
 | userId      | integer   | not null, foreign key |   |   |
-| gameId      | integer   | not null, foreign key |   |   |
 * `userId` references `users` table
-* `gameId` references `games` table
 
-## `mygames`
+## `library_games`
+
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| id          | integer   | not null, primary key |   |   |
+| gameId      | integer   | not null              |   |   |
+| libraryId   | integer   | not null              |   |   |
+* `gameId` references `games` table
+* `libraryId` references `libraries` table
+
+## `my_games`
 
 | column name | data type | details               |   |   |
 |-------------|-----------|-----------------------|---|---|
@@ -68,8 +96,8 @@
 | column name | data type | details               |   |   |
 |-------------|-----------|-----------------------|---|---|
 | id          | integer   | not null, primary key |   |   |
-| body        | text      | not null              |   |   |
-| userId      | integer   | not null, foreign key |   |   |
-| gameId      | integer   | not null, foreign key |   |   |
+| overall     | decimal   | not null              |   |   |
+| userId      | integer   | not null              |   |   |
+| gameId      | integer   | not null              |   |   |
 * `userId` references `users` table
 * `gameId` references `games` table
