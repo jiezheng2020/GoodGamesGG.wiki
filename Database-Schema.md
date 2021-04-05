@@ -7,7 +7,7 @@
 | id             | integer   | not null, primary key |   |   |
 | name           | string    | not null              |   |   |
 | userName       | string    | not null, unique      |   |   |
-| email          | string    | not null              |   |   |
+| email          | string    | not null, unique      |   |   |
 | hashedPassword | string    | not null              |   |   |
 
 ## `games`
