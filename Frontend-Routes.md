@@ -16,7 +16,7 @@ This page displays the default home screen to not logged in users with nav bar t
 
 * `GET /authorized`
 
-## /sign-up
+## /signup
 
 ### Sign Up page
 
@@ -25,9 +25,17 @@ This page will render a form for a user to create an account
 * `GET /signup`
 * `POST /signup`
 
+## /login
+
+### Sign Up page
+
+This page will render a form for a user to log into an existing account
+
+* `GET /login`
+* `POST /login`
 
 
-## /myGames
+## /mygames
 
 ### My Games Page
 
@@ -39,27 +47,13 @@ This page will render all of the games the user has added to their library (play
 * `DELETE /myGames`
 
 
-
-## /accountInfo
-
-### Accounts page
-
-This page will render personal info specific to the user, name, username, email, etc.
-
-* `GET /accountInfo`
-* `POST /accountInfo`
-* `PUT /accountInfo`
-* `DELETE /accountInfo`
-
-
-## /game/:id
+## /games/:id
 
 ### Game Page
 
 This page will render info specific to a certain game and allow users to leave a review or rating as well as add that game to their library
 
-* `GET /game/:id`
-
+* `GET /games/:id`
 
 
 ## /notFound
