@@ -1,15 +1,20 @@
 # Frontend Routes
 
-## /home-page
+## /
 
-### Home Page
+### Home Page (Unauthorized)
+
+This page displays the default home screen to not logged in users with nav bar to different links such as games, a login page, and a sign up page.
+
+* `GET /`
+
+## /authorized
+
+### Home Page (Authorized)
 
 This page displays the default home screen to not logged in users with nav bar to different links such as games and a sign up page.
 
-* `GET /home-page`
-* `POST /home-page`
-
-
+* `GET /authorized`
 
 ## /home-page/user
 
