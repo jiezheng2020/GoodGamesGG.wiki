@@ -16,16 +16,14 @@ This page displays the default home screen to not logged in users with nav bar t
 
 * `GET /authorized`
 
-## /home-page/user
-
 ## /sign-up
 
 ### Sign Up page
 
 This page will render a form for a user to create an account
 
-* `GET /sign-up`
-* `POST /sign-up`
+* `GET /signup`
+* `POST /signup`
 
 
 
