@@ -10,8 +10,6 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 * Logged in users are directed to the home page which displays their recommended games by console type.
 * Logged out users are directed to the home page displaying several of the highest rated games.
 
-## 2. Hosting on Heroku
-
 ## 3. Reviews
 
 * Logged in users can post review for a game of their choice.
@@ -37,14 +35,14 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 
 ## 7. Production README
 
-* GoodGamesGG will be a website tailored to gamers who want to find recommendations for games similar to their preferences, whether it's by console type or genres.
-* How to start development environment
-* Technologies used // Postresql, HTML/CSS, Node, Express technologies will be utilized to create and seed our database and connect it the front end of our application.  
-* [GoodGamesGG]
-* Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
+* Brief explanation of what the app is and does.
+* How to start development environment.
+* Technologies used.
+* Link to Live Site.
+* Link to Wiki Docs.
+* Discussion of two features that show off the team's technical abilities.
+* Discussion of both challenges faced and the way the team solved them.
+* Code snippets to highlight the best code.
 
 ## 8. Bonus Features
 
