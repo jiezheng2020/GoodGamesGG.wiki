@@ -31,6 +31,8 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 ## 6. Game Collections
 
 * Logged in users can add games to their collection via game played status.
+* Logged in users can create a custom library within their my games collection
+* Logged in users can change played status of games
 * Logged out users will not be able to access the collection feature.
 
 ## 7. Production README
