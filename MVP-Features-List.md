@@ -46,7 +46,4 @@ GoodGamesGG, a Goodreads clone, is a website for users to search for games, shar
 
 ## 8. Bonus Features
 
-* Search bar feature to search across models 
-* Implement a genre tag on games
-
-[GoodGamesGG]:https://www.google.com/
+* Games are associated with a console type that users set when signing up, so authorized users are able to get recommendations based on this preference.
