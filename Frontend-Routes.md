@@ -40,8 +40,8 @@ This page will render a form for a user to log into an existing account
 
 This page will render all games in database and allow users to filter and order through specified options. 
 
-* `GET /games/:id`
-## /games/:id
+* `GET /games`
+## /games
 
 ### Game Page
 
