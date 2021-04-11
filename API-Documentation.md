@@ -27,9 +27,11 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Adding to Custom Game Collection
 
+* A logged in user may add a game to their existing game collection, which by default includes All, Played, and Currently Playing, but with an option to create a custom game collection.
+
   * `POST /api/mygames/`
   * `PUT /api/mygames/`
 
-* A logged in user may add a game to their existing game collection, which by default includes All, Played, and Currently Playing, but with an option to create a custom game collection.
+
   
 
