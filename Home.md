@@ -1,6 +1,6 @@
 # Welcome to the GoodGames!
 
-GoodGames, a [Goodreads] clone, is a social cataloging website that allows users to
+GoodGames, a [Goodreads] inspired project, is a social cataloging website that allows users to
 search its database of videogames. Users can signup/login to create lists of videogames
 to help keep track of and organize their videogame history.
 
