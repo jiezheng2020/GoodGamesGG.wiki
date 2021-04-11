@@ -41,10 +41,10 @@ This page will render a form for a user to log into an existing account
 
 This page will render all of the games the user has added to their library (played, wants to play, currently playing)
 
-* `GET /myGames`
-* `POST /myGames`
-* `PUT /myGames`
-* `DELETE /myGames`
+* `GET /mygames`
+* `POST /mygames`
+* `PUT /mygames`
+* `DELETE /mygames`
 
 
 ## /games/:id
