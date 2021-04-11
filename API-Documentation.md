@@ -24,6 +24,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /api/games/:id`
   * `PUT /api/games/:id`
+  * `DELETE /api/games/:id`
 
 ## Adding to Custom Game Collection
 
@@ -31,6 +32,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /api/mygames/`
   * `PUT /api/mygames/`
+  * `DELETE /api/mygames/`
 
 
   
