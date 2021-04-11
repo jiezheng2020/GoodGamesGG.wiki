@@ -2,21 +2,27 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+## Filter
+
+* A logged in user may filter through games through specified filter options.
+
+  * `POST/games/api`
+
 ## Rating
 
 * A logged in user may add, edit, or delete a rating they have made to a game and see it update without having to refresh the page.
 
-  * `POST /api/game/:id/`
-  * `PUT /api/game/:id/`
-  * `DELETE /api/game/:id/`
+  * `POST /games/:id/`
+  * `PUT /games/:id/`
+  * `DELETE /games/:id/`
 
 ## Review
 
 * A logged in user may add, edit, or delete a review they have made to a game and see it update without having to refresh the page.
   
-  * `POST /api/game/:id/`
-  * `PUT /api/game/:id/`
-  * `DELETE /api/game/:id/`
+  * `POST /games/:id/`
+  * `PUT /games/:id/`
+  * `DELETE /games/:id/`
 
 ## Adding to My Games
 
