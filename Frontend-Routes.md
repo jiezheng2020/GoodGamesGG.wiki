@@ -34,6 +34,20 @@ This page will render a form for a user to log into an existing account
 * `GET /login`
 * `POST /login`
 
+## /games
+
+### All Games Page
+
+This page will render all games in database and allow users to filter and order through specified options. 
+
+* `GET /games/:id`
+## /games/:id
+
+### Game Page
+
+This page will render info specific to a certain game and allow users to leave a review or rating as well as add that game to their library.
+
+* `GET /games/:id`
 
 ## /mygames
 
@@ -45,16 +59,6 @@ This page will render all of the games the user has added to their library (play
 * `POST /mygames`
 * `PUT /mygames`
 * `DELETE /mygames`
-
-
-## /games/:id
-
-### Game Page
-
-This page will render info specific to a certain game and allow users to leave a review or rating as well as add that game to their library
-
-* `GET /games/:id`
-
 
 ## /notFound
 
