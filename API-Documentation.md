@@ -24,21 +24,18 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PUT /games/:id/`
   * `DELETE /games/:id/`
 
-## Adding to My Games
+## Adding a Custom Game Collection
 
-* A logged in user may add a game to their games list on the game's page or update the play status, and see either confirmed without having to refresh the page.
+* A logged in user may add a custom game collection in addition to the default collections.
 
-  * `POST /api/games/:id`
-  * `PUT /api/games/:id`
-  * `DELETE /api/games/:id`
+  * `POST /mygames/libraries/add`
 
 ## Adding to Custom Game Collection
 
 * A logged in user may add a game to their existing game collection, which by default includes All, Played, and Currently Playing, but with an option to create a custom game collection.
 
-  * `POST /api/mygames/`
-  * `PUT /api/mygames/`
-  * `DELETE /api/mygames/`
+  * `POST /mygames/libraries/:libraryId/:gameId/add`
+  * `PUT /mygames/:gameId/played`
 
 
   
