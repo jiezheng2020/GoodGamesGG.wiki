@@ -29,6 +29,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may add a custom game collection in addition to the default collections.
 
   * `POST /mygames/libraries/add`
+  * `DELETE /mygames/libraries/:libraryId/delete`
 
 ## Adding to Custom Game Collection
 
@@ -36,6 +37,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /mygames/libraries/:libraryId/:gameId/add`
   * `PUT /mygames/:gameId/played`
+  * `DELETE /mygames/libraries/:libraryId/:gameId/delete`
+  * `DELETE /mygames/:gameId/delete`
 
 
   
