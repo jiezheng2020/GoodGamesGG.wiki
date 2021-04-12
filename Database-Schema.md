@@ -81,23 +81,13 @@
 * `userId` references `users` table
 * `gameId` references `games` table
 
-## `reviews`
-
-| column name | data type | details               |   |   |
-|-------------|-----------|-----------------------|---|---|
-| id          | integer   | not null, primary key |   |   |
-| body        | text      | not null              |   |   |
-| userId      | integer   | not null, foreign key |   |   |
-| gameId      | integer   | not null, foreign key |   |   |
-* `userId` references `users` table
-* `gameId` references `games` table
-
 ## `ratings`
 
 | column name | data type | details               |   |   |
 |-------------|-----------|-----------------------|---|---|
 | id          | integer   | not null, primary key |   |   |
-| overall     | decimal   | not null              |   |   |
+| overall     | integer   | not null              |   |   |
+| body        | text      |                       |   |   |
 | userId      | integer   | not null              |   |   |
 | gameId      | integer   | not null              |   |   |
 * `userId` references `users` table
