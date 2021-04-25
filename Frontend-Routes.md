@@ -27,7 +27,7 @@ This page will render a form for a user to create an account
 
 ## /login
 
-### Sign Up page
+### Log In page
 
 This page will render a form for a user to log into an existing account
 
